@@ -15,18 +15,22 @@ Più semplicemente, è possibile forkare la repo con i video, creando così auto
  E' anche possibile rispondere al post Reddit oppure lasciare un commento sotto la pagina Wordpress o quella di Archive.org.
 
 [Account GitHub](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
 [Account Archive.org](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
 [Account Reddit](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
 [Issues GitHub](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
+
 Miei mirrors e reuploads:
-**GitHub Info**
-**GitHub Archivio**
-**Neocities Info**
-**Wordpress Info**
-**Reddit Info**
-**Archive.org Info**
-**Archive.org Archivio**
-**Telegram Archivio**
-**OneDrive Archivio**
-**MediaFire Archivio**
+[GitHub Info](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[GitHub Archivio](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Neocities Info](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Wordpress Info](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Reddit Info](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Archive.org Info](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Archive.org Archivio](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Telegram Archivio](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[OneDrive Archivio](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[MediaFire Archivio](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
